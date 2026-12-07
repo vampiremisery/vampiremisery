@@ -11,7 +11,7 @@
 
 
 <div align="center">
-  <img src="https://https://github.com/vampiremisery/vampiremisery/blob/eedb146d901d127b85c3e3f58950b197fb376ca1/file_00000000f7d88211b2d5bfefe741ade5.png" width="250" alt="Image" />
+  <img src="https://github.com/vampiremisery/vampiremisery/blob/eedb146d901d127b85c3e3f58950b197fb376ca1/file_00000000f7d88211b2d5bfefe741ade5.png" width="250" alt="Image" />
 </div>
 
 
