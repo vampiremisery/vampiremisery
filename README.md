@@ -2,10 +2,10 @@
 
 <p align="center">
   <a href="https://instagram.com/ahnniezi">
-    <img src="https://img.shields.io/badge/INS-e63946?style=for-the-badge&labelColor=e63946&color=cfe1df" alt="INS">
+    <img src="https://img.shields.io/badge/INS-e63946?style=for-the-badge&labelColor=e63946&color=9d9392" alt="INS">
   </a>
   <a href="https://discord.gg/bundori">
-    <img src="https://img.shields.io/badge/DIS-ffffff?style=for-the-badge&labelColor=ffffff&color=5c6665&logoColor=5c6665" alt="DIS">
+    <img src="https://img.shields.io/badge/DIS-ffffff?style=for-the-badge&labelColor=ffffff&color=fff6f4&logoColor=5c6665" alt="DIS">
   </a>
 </p>
 
