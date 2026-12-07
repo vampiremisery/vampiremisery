@@ -9,6 +9,7 @@
   </a>
 </p>
 
-![image alt](https://github.com/vampiremisery/vampiremisery/blob/eedb146d901d127b85c3e3f58950b197fb376ca1/file_00000000f7d88211b2d5bfefe741ade5.png) 
+<img src="https://github.com/vampiremisery/vampiremisery/blob/eedb146d901d127b85c3e3f58950b197fb376ca1/file_00000000f7d88211b2d5bfefe741ade5.png" width="300" alt="Image">
+
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=ADBEBA&center=true&width=435&lines=shut+the+fck+up;%3A%29+)](https://git.io/typing-svg)
