@@ -1,4 +1,4 @@
-![Views](https://komarev.com/ghpvc/?username=vampiremisery&style=plastic&color=d6caca&label=⸝⸝)
+![Views](https://komarev.com/ghpvc/?username=vampiremisery&style=plastic&color=cff7c5&label=⸝⸝)
 
 <p align="center">
   <a href="https://instagram.com/ahnniezi">
@@ -13,6 +13,7 @@
   <img src="https://github.com/vampiremisery/vampiremisery/blob/bfcbc416807df9713cd50cc27967595d935d40bb/237c26e39a6321953740d57d2a02c879.gif" width="250" alt="Image" />
 </div>
 
+
 <div align="center">
   <img src="https://github.com/vampiremisery/vampiremisery/blob/abf7d0bd12e885e0a597985746a8c6e0d6648cf5/file_00000000f7b48209ac7feb7965f57149.png" width="100" alt="Image" />
 </div>
@@ -22,4 +23,4 @@
 
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=9d9392&center=true&width=435&lines=shut+the+fck+up;%3A%29+)](https://git.io/typing-svg)
+
