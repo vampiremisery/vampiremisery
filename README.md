@@ -10,12 +10,14 @@
 </p>
 
 <div align="center">
-  <img src="https://github.com/vampiremisery/vampiremisery/blob/abf7d0bd12e885e0a597985746a8c6e0d6648cf5/file_00000000f7b48209ac7feb7965f57149.png" width="100" alt="Image" />
+  <img src="https://github.com/vampiremisery/vampiremisery/blob/bfcbc416807df9713cd50cc27967595d935d40bb/237c26e39a6321953740d57d2a02c879.gif" width="250" alt="Image" />
 </div>
 
 <div align="center">
-  <img src="https://github.com/vampiremisery/vampiremisery/blob/eedb146d901d127b85c3e3f58950b197fb376ca1/file_00000000f7d88211b2d5bfefe741ade5.png" width="250" alt="Image" />
+  <img src="https://github.com/vampiremisery/vampiremisery/blob/abf7d0bd12e885e0a597985746a8c6e0d6648cf5/file_00000000f7b48209ac7feb7965f57149.png" width="100" alt="Image" />
 </div>
+
+
 
 
 
