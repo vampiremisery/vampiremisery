@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://instagram.com/ahnniezi">
-    <img src="https://img.shields.io/badge/INS-e63946?style=for-the-badge&labelColor=e63946&color=cff7c5" alt="INS">
+    <img src="https://img.shields.io/badge/INS-e63946?style=for-the-badge&labelColor=e63946&color=d3d6a4" alt="INS">
   </a>
   <a href="https://discord.gg/bundori">
     <img src="https://img.shields.io/badge/DIS-ffffff?style=for-the-badge&labelColor=ffffff&color=f7fae5&logoColor=f7fae5" alt="DIS">
