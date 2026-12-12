@@ -1,11 +1,11 @@
-![Views](https://komarev.com/ghpvc/?username=vampiremisery&style=plastic&color=cff7c5&label=⸝⸝)
+![Views](https://komarev.com/ghpvc/?username=vampiremisery&style=plastic&color=eef6c4&label=⸝⸝)
 
 <p align="center">
   <a href="https://instagram.com/ahnniezi">
-    <img src="https://img.shields.io/badge/INS-e63946?style=for-the-badge&labelColor=e63946&color=9d9392" alt="INS">
+    <img src="https://img.shields.io/badge/INS-e63946?style=for-the-badge&labelColor=e63946&color=cff7c5" alt="INS">
   </a>
   <a href="https://discord.gg/bundori">
-    <img src="https://img.shields.io/badge/DIS-ffffff?style=for-the-badge&labelColor=ffffff&color=fff6f4&logoColor=5c6665" alt="DIS">
+    <img src="https://img.shields.io/badge/DIS-ffffff?style=for-the-badge&labelColor=ffffff&color=f7fae5&logoColor=f7fae5" alt="DIS">
   </a>
 </p>
 
